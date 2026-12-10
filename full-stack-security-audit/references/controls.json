@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "FE-01",
+    "category": "Frontend",
+    "objective": "Context-aware HTML escaping",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-02",
+    "category": "Frontend",
+    "objective": "DOM rendering avoids unsafe sinks",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-03",
+    "category": "Frontend",
+    "objective": "HTML sanitization",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-04",
+    "category": "Frontend",
+    "objective": "CSP policy restricts scripts",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-05",
+    "category": "Frontend",
+    "objective": "CSP nonce lifecycle",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-06",
+    "category": "Frontend",
+    "objective": "Clickjacking protection",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-07",
+    "category": "Frontend",
+    "objective": "Client storage excludes secrets",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-08",
+    "category": "Frontend",
+    "objective": "Client bundle excludes confidential config",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-09",
+    "category": "Frontend",
+    "objective": "Source map publication policy",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-10",
+    "category": "Frontend",
+    "objective": "Third-party script inventory",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-11",
+    "category": "Frontend",
+    "objective": "SRI for eligible external resources",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-12",
+    "category": "Frontend",
+    "objective": "Cross-origin messaging validates origin",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FE-13",
+    "category": "Frontend",
+    "objective": "Browser cache excludes sensitive responses",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-01",
+    "category": "Backend",
+    "objective": "Server validates request schema",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-02",
+    "category": "Backend",
+    "objective": "Reject unexpected fields",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-03",
+    "category": "Backend",
+    "objective": "Parameterized database queries",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-04",
+    "category": "Backend",
+    "objective": "Safe OS process invocation",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-05",
+    "category": "Backend",
+    "objective": "Canonical filesystem path containment",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-06",
+    "category": "Backend",
+    "objective": "Outbound destinations constrained",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-07",
+    "category": "Backend",
+    "objective": "Redirect destinations constrained",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-08",
+    "category": "Backend",
+    "objective": "Safe deserialization",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-09",
+    "category": "Backend",
+    "objective": "Template data isolated from expressions",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-10",
+    "category": "Backend",
+    "objective": "XML external entities disabled",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-11",
+    "category": "Backend",
+    "objective": "Error responses omit internals",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-12",
+    "category": "Backend",
+    "objective": "Request size limits",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BE-13",
+    "category": "Backend",
+    "objective": "Server validates content type",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-01",
+    "category": "API security",
+    "objective": "Inventory all API versions",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-02",
+    "category": "API security",
+    "objective": "Authenticate protected routes",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-03",
+    "category": "API security",
+    "objective": "Object-level authorization",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-04",
+    "category": "API security",
+    "objective": "Function-level authorization",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-05",
+    "category": "API security",
+    "objective": "Property-level write authorization",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-06",
+    "category": "API security",
+    "objective": "Property-level read authorization",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-07",
+    "category": "API security",
+    "objective": "Pagination and response limits",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-08",
+    "category": "API security",
+    "objective": "Per-user request quotas",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-09",
+    "category": "API security",
+    "objective": "Schema validation",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-10",
+    "category": "API security",
+    "objective": "GraphQL query complexity limits",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-11",
+    "category": "API security",
+    "objective": "WebSocket handshake and message authorization",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-12",
+    "category": "API security",
+    "objective": "Service-to-service identity",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "API-13",
+    "category": "API security",
+    "objective": "Deprecated endpoints disabled or governed",
+    "reference_family": "OWASP API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-01",
+    "category": "Authentication",
+    "objective": "Password hashing algorithm and cost",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-02",
+    "category": "Authentication",
+    "objective": "Password length policy",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-03",
+    "category": "Authentication",
+    "objective": "Compromised password screening",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-04",
+    "category": "Authentication",
+    "objective": "Login throttling",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-05",
+    "category": "Authentication",
+    "objective": "MFA enrollment verification",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-06",
+    "category": "Authentication",
+    "objective": "MFA recovery protection",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-07",
+    "category": "Authentication",
+    "objective": "Account enumeration resistance",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-08",
+    "category": "Authentication",
+    "objective": "Password reset token expiry and single use",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-09",
+    "category": "Authentication",
+    "objective": "Email verification lifecycle",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-10",
+    "category": "Authentication",
+    "objective": "Session rotation after login",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-11",
+    "category": "Authentication",
+    "objective": "Session revocation after logout",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-12",
+    "category": "Authentication",
+    "objective": "JWT signature issuer audience and expiry validation",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AUTH-13",
+    "category": "Authentication",
+    "objective": "OAuth state PKCE and redirect validation",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-01",
+    "category": "Access control",
+    "objective": "Deny by default",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-02",
+    "category": "Access control",
+    "objective": "Central server-side permission enforcement",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-03",
+    "category": "Access control",
+    "objective": "Role assignment restricted",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-04",
+    "category": "Access control",
+    "objective": "Object ownership verification",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-05",
+    "category": "Access control",
+    "objective": "Tenant isolation on reads",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-06",
+    "category": "Access control",
+    "objective": "Tenant isolation on writes",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-07",
+    "category": "Access control",
+    "objective": "Tenant isolation on exports",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-08",
+    "category": "Access control",
+    "objective": "Admin endpoints protected",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-09",
+    "category": "Access control",
+    "objective": "Privilege escalation workflow",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-10",
+    "category": "Access control",
+    "objective": "Service account scope",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-11",
+    "category": "Access control",
+    "objective": "Authorization for background jobs",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-12",
+    "category": "Access control",
+    "objective": "Permission changes invalidate caches",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AC-13",
+    "category": "Access control",
+    "objective": "Negative role-matrix tests",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-01",
+    "category": "Database",
+    "objective": "Least privilege DB accounts",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-02",
+    "category": "Database",
+    "objective": "RLS enabled where necessary",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-03",
+    "category": "Database",
+    "objective": "RLS read policy",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-04",
+    "category": "Database",
+    "objective": "RLS insert policy",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-05",
+    "category": "Database",
+    "objective": "RLS update policy",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-06",
+    "category": "Database",
+    "objective": "RLS delete policy",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-07",
+    "category": "Database",
+    "objective": "Anonymous DB access bounded",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-08",
+    "category": "Database",
+    "objective": "Privileged service keys backend-only",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-09",
+    "category": "Database",
+    "objective": "Storage access rules",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-10",
+    "category": "Database",
+    "objective": "Database transport encryption",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-11",
+    "category": "Database",
+    "objective": "Backup encryption",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-12",
+    "category": "Database",
+    "objective": "Restore tested",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DB-13",
+    "category": "Database",
+    "objective": "Migration permission regression review",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-01",
+    "category": "Cryptography",
+    "objective": "Approved algorithms",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-02",
+    "category": "Cryptography",
+    "objective": "Key length policy",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-03",
+    "category": "Cryptography",
+    "objective": "Cryptographically secure random generator",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-04",
+    "category": "Cryptography",
+    "objective": "Unique nonces where required",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-05",
+    "category": "Cryptography",
+    "objective": "Authenticated encryption",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-06",
+    "category": "Cryptography",
+    "objective": "Password hashes separate from encryption",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-07",
+    "category": "Cryptography",
+    "objective": "Secrets not used as salts",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-08",
+    "category": "Cryptography",
+    "objective": "Key rotation procedure",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-09",
+    "category": "Cryptography",
+    "objective": "Key revocation procedure",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-10",
+    "category": "Cryptography",
+    "objective": "Key storage and access controls",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-11",
+    "category": "Cryptography",
+    "objective": "Signature verification fails closed",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-12",
+    "category": "Cryptography",
+    "objective": "Sensitive data encrypted at rest as needed",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CRYPTO-13",
+    "category": "Cryptography",
+    "objective": "No custom cryptographic protocol without review",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-01",
+    "category": "Secret management",
+    "objective": "No credentials in source",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-02",
+    "category": "Secret management",
+    "objective": "No confidential values in frontend env",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-03",
+    "category": "Secret management",
+    "objective": "No secrets in logs",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-04",
+    "category": "Secret management",
+    "objective": "No secrets in error responses",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-05",
+    "category": "Secret management",
+    "objective": "No secrets in build artifacts",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-06",
+    "category": "Secret management",
+    "objective": "No secrets in repository history",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-07",
+    "category": "Secret management",
+    "objective": "Environment files ignored",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-08",
+    "category": "Secret management",
+    "objective": "Secret manager access restricted",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-09",
+    "category": "Secret management",
+    "objective": "Production and development keys separated",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-10",
+    "category": "Secret management",
+    "objective": "Short-lived credentials where supported",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-11",
+    "category": "Secret management",
+    "objective": "Rotation after exposure",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-12",
+    "category": "Secret management",
+    "objective": "Revocation after employee offboarding",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SECRET-13",
+    "category": "Secret management",
+    "objective": "Test fixtures use synthetic credentials",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-01",
+    "category": "Network and TLS",
+    "objective": "HTTPS enforced",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-02",
+    "category": "Network and TLS",
+    "objective": "TLS protocol policy",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-03",
+    "category": "Network and TLS",
+    "objective": "Certificate hostname and expiry validation",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-04",
+    "category": "Network and TLS",
+    "objective": "HSTS policy",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-05",
+    "category": "Network and TLS",
+    "objective": "Origin ingress restrictions",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-06",
+    "category": "Network and TLS",
+    "objective": "Egress policy",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-07",
+    "category": "Network and TLS",
+    "objective": "Network segmentation",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-08",
+    "category": "Network and TLS",
+    "objective": "Private database connectivity",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-09",
+    "category": "Network and TLS",
+    "objective": "Firewall least privilege",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-10",
+    "category": "Network and TLS",
+    "objective": "Proxy trust boundaries",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-11",
+    "category": "Network and TLS",
+    "objective": "DNS ownership and stale records review",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-12",
+    "category": "Network and TLS",
+    "objective": "Administrative services restricted",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "NET-13",
+    "category": "Network and TLS",
+    "objective": "Service discovery access controls",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-01",
+    "category": "Cloud",
+    "objective": "Cloud IAM least privilege",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-02",
+    "category": "Cloud",
+    "objective": "No unintended public storage",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-03",
+    "category": "Cloud",
+    "objective": "Storage encryption configuration",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-04",
+    "category": "Cloud",
+    "objective": "Cloud audit logging",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-05",
+    "category": "Cloud",
+    "objective": "Workload identity rather than static keys",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-06",
+    "category": "Cloud",
+    "objective": "Separate environment accounts",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-07",
+    "category": "Cloud",
+    "objective": "Public IP inventory",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-08",
+    "category": "Cloud",
+    "objective": "Managed database access restrictions",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-09",
+    "category": "Cloud",
+    "objective": "Metadata service protections",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-10",
+    "category": "Cloud",
+    "objective": "Backup access controls",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-11",
+    "category": "Cloud",
+    "objective": "Cloud resource ownership tags",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-12",
+    "category": "Cloud",
+    "objective": "Cloud security alert routing",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CLOUD-13",
+    "category": "Cloud",
+    "objective": "Review infrastructure drift",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-01",
+    "category": "Containers",
+    "objective": "Non-root runtime",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-02",
+    "category": "Containers",
+    "objective": "No privileged containers",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-03",
+    "category": "Containers",
+    "objective": "Drop unnecessary capabilities",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-04",
+    "category": "Containers",
+    "objective": "Read-only filesystem where practical",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-05",
+    "category": "Containers",
+    "objective": "Image version pinning",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-06",
+    "category": "Containers",
+    "objective": "Trusted base images",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-07",
+    "category": "Containers",
+    "objective": "Image vulnerability review",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-08",
+    "category": "Containers",
+    "objective": "No secrets in image layers",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-09",
+    "category": "Containers",
+    "objective": "Resource limits",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-10",
+    "category": "Containers",
+    "objective": "Kubernetes RBAC least privilege",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-11",
+    "category": "Containers",
+    "objective": "Network policies",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-12",
+    "category": "Containers",
+    "objective": "Admission controls",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CONT-13",
+    "category": "Containers",
+    "objective": "Secrets mounted with limited access",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-01",
+    "category": "Supply chain",
+    "objective": "Dependency manifests inventoried",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-02",
+    "category": "Supply chain",
+    "objective": "Lockfile coverage",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-03",
+    "category": "Supply chain",
+    "objective": "Known vulnerability review",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-04",
+    "category": "Supply chain",
+    "objective": "Advisory data freshness",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-05",
+    "category": "Supply chain",
+    "objective": "Transitive dependency review",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-06",
+    "category": "Supply chain",
+    "objective": "Package source trust",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-07",
+    "category": "Supply chain",
+    "objective": "Dependency integrity verification",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-08",
+    "category": "Supply chain",
+    "objective": "Typosquat review",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-09",
+    "category": "Supply chain",
+    "objective": "Unused dependencies removed",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-10",
+    "category": "Supply chain",
+    "objective": "SBOM generation",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-11",
+    "category": "Supply chain",
+    "objective": "Build provenance",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-12",
+    "category": "Supply chain",
+    "objective": "Artifact signing or verification",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "SUP-13",
+    "category": "Supply chain",
+    "objective": "Update and patch ownership",
+    "reference_family": "SSDF / OWASP Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-01",
+    "category": "CI/CD",
+    "objective": "Least privilege pipeline tokens",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-02",
+    "category": "CI/CD",
+    "objective": "Protected release branches",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-03",
+    "category": "CI/CD",
+    "objective": "Required review",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-04",
+    "category": "CI/CD",
+    "objective": "Untrusted pull request isolation",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-05",
+    "category": "CI/CD",
+    "objective": "Secrets unavailable to untrusted jobs",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-06",
+    "category": "CI/CD",
+    "objective": "Workflow action pinning",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-07",
+    "category": "CI/CD",
+    "objective": "Artifact integrity",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-08",
+    "category": "CI/CD",
+    "objective": "Deployment approval gates",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-09",
+    "category": "CI/CD",
+    "objective": "Runner isolation",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-10",
+    "category": "CI/CD",
+    "objective": "Environment separation",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-11",
+    "category": "CI/CD",
+    "objective": "Pipeline audit logs",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-12",
+    "category": "CI/CD",
+    "objective": "Security gate cannot silently fail",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "CI-13",
+    "category": "CI/CD",
+    "objective": "Rollback authorization",
+    "reference_family": "SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-01",
+    "category": "Business logic",
+    "objective": "Document allowed state transitions",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-02",
+    "category": "Business logic",
+    "objective": "Reject out-of-order state changes",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-03",
+    "category": "Business logic",
+    "objective": "Enforce limits on server",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-04",
+    "category": "Business logic",
+    "objective": "Validate quantities and units",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-05",
+    "category": "Business logic",
+    "objective": "Check inventory atomically",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-06",
+    "category": "Business logic",
+    "objective": "Prevent duplicate operations",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-07",
+    "category": "Business logic",
+    "objective": "Concurrency invariants",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-08",
+    "category": "Business logic",
+    "objective": "Ownership at each step",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-09",
+    "category": "Business logic",
+    "objective": "Approval separation of duties",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-10",
+    "category": "Business logic",
+    "objective": "Time-window enforcement",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-11",
+    "category": "Business logic",
+    "objective": "Workflow cancellation rules",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-12",
+    "category": "Business logic",
+    "objective": "Audit sensitive transitions",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "BIZ-13",
+    "category": "Business logic",
+    "objective": "Test failure and rollback scenarios",
+    "reference_family": "ASVS / WSTG",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-01",
+    "category": "Payments",
+    "objective": "Server computes amount",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-02",
+    "category": "Payments",
+    "objective": "Currency validation",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-03",
+    "category": "Payments",
+    "objective": "Trusted product price lookup",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-04",
+    "category": "Payments",
+    "objective": "Webhook signature verification",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-05",
+    "category": "Payments",
+    "objective": "Webhook replay protection",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-06",
+    "category": "Payments",
+    "objective": "Idempotent transaction handling",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-07",
+    "category": "Payments",
+    "objective": "Payment confirmation server-side",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-08",
+    "category": "Payments",
+    "objective": "Order-payment association",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-09",
+    "category": "Payments",
+    "objective": "Refund permission",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-10",
+    "category": "Payments",
+    "objective": "Refund amount limits",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-11",
+    "category": "Payments",
+    "objective": "Subscription entitlement validation",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-12",
+    "category": "Payments",
+    "objective": "No sensitive card data in app logs",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PAY-13",
+    "category": "Payments",
+    "objective": "Reconciliation of transaction states",
+    "reference_family": "ASVS / API Top 10",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-01",
+    "category": "AI and LLM",
+    "objective": "Untrusted prompt data separated from instructions",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-02",
+    "category": "AI and LLM",
+    "objective": "Retrieved content treated as untrusted",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-03",
+    "category": "AI and LLM",
+    "objective": "Tool allowlists",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-04",
+    "category": "AI and LLM",
+    "objective": "Tool argument validation",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-05",
+    "category": "AI and LLM",
+    "objective": "Least privilege tool credentials",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-06",
+    "category": "AI and LLM",
+    "objective": "Approval for sensitive actions",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-07",
+    "category": "AI and LLM",
+    "objective": "Tenant-isolated retrieval",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-08",
+    "category": "AI and LLM",
+    "objective": "Sensitive output filtering",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-09",
+    "category": "AI and LLM",
+    "objective": "No secrets in system prompt",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-10",
+    "category": "AI and LLM",
+    "objective": "Token and spending limits",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-11",
+    "category": "AI and LLM",
+    "objective": "Model output treated as untrusted",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-12",
+    "category": "AI and LLM",
+    "objective": "Human review for consequential actions",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AI-13",
+    "category": "AI and LLM",
+    "objective": "Regression tests with synthetic prompt-injection scenarios",
+    "reference_family": "OWASP GenAI",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-01",
+    "category": "Privacy and data",
+    "objective": "Personal data inventory",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-02",
+    "category": "Privacy and data",
+    "objective": "Purpose and minimization review",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-03",
+    "category": "Privacy and data",
+    "objective": "Retention policy",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-04",
+    "category": "Privacy and data",
+    "objective": "Deletion workflow",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-05",
+    "category": "Privacy and data",
+    "objective": "Export authorization",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-06",
+    "category": "Privacy and data",
+    "objective": "Sensitive data masking",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-07",
+    "category": "Privacy and data",
+    "objective": "Access logging",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-08",
+    "category": "Privacy and data",
+    "objective": "Consent controls where required",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-09",
+    "category": "Privacy and data",
+    "objective": "Third-party processor inventory",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-10",
+    "category": "Privacy and data",
+    "objective": "Data residency review",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-11",
+    "category": "Privacy and data",
+    "objective": "Nonproduction data sanitized",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-12",
+    "category": "Privacy and data",
+    "objective": "Backup retention aligned",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "PRIV-13",
+    "category": "Privacy and data",
+    "objective": "Privacy incident escalation",
+    "reference_family": "ASVS / privacy engineering",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-01",
+    "category": "Files and storage",
+    "objective": "Upload authorization",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-02",
+    "category": "Files and storage",
+    "objective": "Download authorization",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-03",
+    "category": "Files and storage",
+    "objective": "File size bounds",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-04",
+    "category": "Files and storage",
+    "objective": "Allowed file type verification",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-05",
+    "category": "Files and storage",
+    "objective": "Safe generated storage names",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-06",
+    "category": "Files and storage",
+    "objective": "Storage outside executable web root",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-07",
+    "category": "Files and storage",
+    "objective": "Path containment",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-08",
+    "category": "Files and storage",
+    "objective": "Malware review where applicable",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-09",
+    "category": "Files and storage",
+    "objective": "Archive expansion bounds",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-10",
+    "category": "Files and storage",
+    "objective": "Signed URL expiration",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-11",
+    "category": "Files and storage",
+    "objective": "Signed URL scope",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-12",
+    "category": "Files and storage",
+    "objective": "Content disposition for untrusted files",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FILE-13",
+    "category": "Files and storage",
+    "objective": "Image metadata handling",
+    "reference_family": "ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-01",
+    "category": "Architecture",
+    "objective": "Asset inventory",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-02",
+    "category": "Architecture",
+    "objective": "Data flow diagram",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-03",
+    "category": "Architecture",
+    "objective": "Trust boundary mapping",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-04",
+    "category": "Architecture",
+    "objective": "Threat model",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-05",
+    "category": "Architecture",
+    "objective": "Security requirements ownership",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-06",
+    "category": "Architecture",
+    "objective": "High-risk abuse-case review",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-07",
+    "category": "Architecture",
+    "objective": "Environment separation",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-08",
+    "category": "Architecture",
+    "objective": "Fail-closed design",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-09",
+    "category": "Architecture",
+    "objective": "Least privilege architecture",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-10",
+    "category": "Architecture",
+    "objective": "Service dependency failure review",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-11",
+    "category": "Architecture",
+    "objective": "Sensitive data classification",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-12",
+    "category": "Architecture",
+    "objective": "Security design review for changes",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "ARCH-13",
+    "category": "Architecture",
+    "objective": "Residual risk acceptance owner",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-01",
+    "category": "Logging and incidents",
+    "objective": "Authentication event logging",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-02",
+    "category": "Logging and incidents",
+    "objective": "Authorization denial logging",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-03",
+    "category": "Logging and incidents",
+    "objective": "Admin action audit",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-04",
+    "category": "Logging and incidents",
+    "objective": "Payment event audit",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-05",
+    "category": "Logging and incidents",
+    "objective": "Log access restriction",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-06",
+    "category": "Logging and incidents",
+    "objective": "Sensitive value redaction",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-07",
+    "category": "Logging and incidents",
+    "objective": "Log integrity controls",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-08",
+    "category": "Logging and incidents",
+    "objective": "Time synchronization",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-09",
+    "category": "Logging and incidents",
+    "objective": "Retention policy",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-10",
+    "category": "Logging and incidents",
+    "objective": "Detection alert ownership",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-11",
+    "category": "Logging and incidents",
+    "objective": "Incident response playbook",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-12",
+    "category": "Logging and incidents",
+    "objective": "Recovery communications",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "LOG-13",
+    "category": "Logging and incidents",
+    "objective": "Post-incident remediation tracking",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-01",
+    "category": "Availability",
+    "objective": "Request timeout",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-02",
+    "category": "Availability",
+    "objective": "Upstream timeout",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-03",
+    "category": "Availability",
+    "objective": "Bounded retries",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-04",
+    "category": "Availability",
+    "objective": "Circuit breaker where useful",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-05",
+    "category": "Availability",
+    "objective": "Queue limits",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-06",
+    "category": "Availability",
+    "objective": "Worker concurrency bounds",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-07",
+    "category": "Availability",
+    "objective": "Memory limits",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-08",
+    "category": "Availability",
+    "objective": "Expensive query controls",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-09",
+    "category": "Availability",
+    "objective": "Per-tenant quotas",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-10",
+    "category": "Availability",
+    "objective": "Backpressure",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-11",
+    "category": "Availability",
+    "objective": "Health endpoint safe output",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-12",
+    "category": "Availability",
+    "objective": "Capacity and recovery planning",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "AVAIL-13",
+    "category": "Availability",
+    "objective": "Safe staging resilience test plan",
+    "reference_family": "API Top 10 / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-01",
+    "category": "Deployment",
+    "objective": "Production debug disabled",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-02",
+    "category": "Deployment",
+    "objective": "Default accounts removed",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-03",
+    "category": "Deployment",
+    "objective": "Environment-specific settings",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-04",
+    "category": "Deployment",
+    "objective": "Secure cookie attributes",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-05",
+    "category": "Deployment",
+    "objective": "CORS origin policy",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-06",
+    "category": "Deployment",
+    "objective": "Deployment secrets separated",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-07",
+    "category": "Deployment",
+    "objective": "Build output reviewed",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-08",
+    "category": "Deployment",
+    "objective": "Public directory inventory",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-09",
+    "category": "Deployment",
+    "objective": "Error page redaction",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-10",
+    "category": "Deployment",
+    "objective": "Config drift review",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-11",
+    "category": "Deployment",
+    "objective": "Deployment rollback plan",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-12",
+    "category": "Deployment",
+    "objective": "Release version traceability",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "DEPLOY-13",
+    "category": "Deployment",
+    "objective": "Production access approval",
+    "reference_family": "ASVS / SSDF",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-01",
+    "category": "Security verification",
+    "objective": "SAST results reviewed",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-02",
+    "category": "Security verification",
+    "objective": "Secret scanner coverage reviewed",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-03",
+    "category": "Security verification",
+    "objective": "SCA results reviewed",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-04",
+    "category": "Security verification",
+    "objective": "IaC scanner coverage reviewed",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-05",
+    "category": "Security verification",
+    "objective": "Authorized staging DAST plan",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-06",
+    "category": "Security verification",
+    "objective": "Role matrix regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-07",
+    "category": "Security verification",
+    "objective": "Tenant isolation regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-08",
+    "category": "Security verification",
+    "objective": "Session lifecycle regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-09",
+    "category": "Security verification",
+    "objective": "Input validation regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-10",
+    "category": "Security verification",
+    "objective": "Business invariants regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-11",
+    "category": "Security verification",
+    "objective": "Payment sandbox regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-12",
+    "category": "Security verification",
+    "objective": "AI safety regression",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "TEST-13",
+    "category": "Security verification",
+    "objective": "Test environment cleanup",
+    "reference_family": "WSTG / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-01",
+    "category": "Remediation and release",
+    "objective": "Findings deduplicated",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-02",
+    "category": "Remediation and release",
+    "objective": "Evidence and confidence recorded",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-03",
+    "category": "Remediation and release",
+    "objective": "Severity rationale recorded",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-04",
+    "category": "Remediation and release",
+    "objective": "Affected versions scoped",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-05",
+    "category": "Remediation and release",
+    "objective": "Remediation owner",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-06",
+    "category": "Remediation and release",
+    "objective": "Fix review",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-07",
+    "category": "Remediation and release",
+    "objective": "Regression test added",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-08",
+    "category": "Remediation and release",
+    "objective": "Retest evidence recorded",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-09",
+    "category": "Remediation and release",
+    "objective": "Known risk acceptance documented",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-10",
+    "category": "Remediation and release",
+    "objective": "Material coverage gaps disclosed",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-11",
+    "category": "Remediation and release",
+    "objective": "Critical and high release blockers reviewed",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-12",
+    "category": "Remediation and release",
+    "objective": "Report sanitized",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  },
+  {
+    "id": "FIX-13",
+    "category": "Remediation and release",
+    "objective": "Follow-up and review date assigned",
+    "reference_family": "SSDF / ASVS",
+    "method": "Review relevant source/configuration or design evidence; use authorized local/staging regression where behavior requires verification. Record expected behavior, observed evidence and scope."
+  }
+]
